@@ -1,7 +1,7 @@
 {
   "_comment": "Infiniti remote config — PRD Addendum 14 §N4.2. SOURCE OF TRUTH lives here; PUBLISH a copy to the PUBLIC infiniti-releases repo (raw URL in apps/desktop/src-tauri/src/config.rs::REMOTE_CONFIG_URL) so the app can fetch it unauthenticated. Update = commit the published copy; the app picks it up on next launch / 6h check. The app degrades gracefully (cache, then these-shaped defaults) if it can't fetch.",
   "schema_version": 1,
-  "updated_at": "2026-08-17T00:00:00Z",
+  "updated_at": "2026-12-15T16:35:14Z",
   "channels": {
     "beta": {
       "passphrase_hash": "sha256:6cf83d2f63c86b4afa9aaf4cba08220c1cb30c039faaec83a5541ec31b70cdfd",
@@ -112,6 +112,16 @@
       "dev": true,
       "beta": false,
       "stable": false
+    },
+    "liquid_glass": {
+      "dev": true,
+      "beta": false,
+      "stable": false
+    },
+    "menu_accelerators": {
+      "dev": true,
+      "beta": false,
+      "stable": false
     }
   },
   "kill_switches": {
@@ -157,7 +167,8 @@
     "own_op_replay": false,
     "telemetry_sentry": false,
     "telemetry_posthog": false,
-    "telemetry_aptabase": false
+    "telemetry_aptabase": false,
+    "liquid_glass": false
   },
   "config": {
     "log_level": {
