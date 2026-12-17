@@ -142,6 +142,11 @@
       "dev": true,
       "beta": false,
       "stable": false
+    },
+    "ios_link_card": {
+      "dev": true,
+      "beta": false,
+      "stable": false
     }
   },
   "kill_switches": {
