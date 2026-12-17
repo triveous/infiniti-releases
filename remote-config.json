@@ -1,5 +1,5 @@
 {
-  "_comment": "Infiniti remote config — PRD Addendum 14 §N4.2. SOURCE OF TRUTH lives here; PUBLISH a copy to the PUBLIC infiniti-releases repo (raw URL in apps/desktop/src-tauri/src/config.rs::REMOTE_CONFIG_URL) so the app can fetch it unauthenticated. Update = commit the published copy; the app picks it up on next launch / 6h check. The app degrades gracefully (cache, then these-shaped defaults) if it can't fetch.",
+  "_comment": "Infiniti remote config \u2014 PRD Addendum 14 \u00a7N4.2. SOURCE OF TRUTH lives here; PUBLISH a copy to the PUBLIC infiniti-releases repo (raw URL in apps/desktop/src-tauri/src/config.rs::REMOTE_CONFIG_URL) so the app can fetch it unauthenticated. Update = commit the published copy; the app picks it up on next launch / 6h check. The app degrades gracefully (cache, then these-shaped defaults) if it can't fetch.",
   "schema_version": 1,
   "updated_at": "2026-12-16T10:18:11Z",
   "channels": {
@@ -129,6 +129,16 @@
       "stable": false
     },
     "android_phone_list_table": {
+      "dev": true,
+      "beta": false,
+      "stable": false
+    },
+    "ios_nested_folders": {
+      "dev": true,
+      "beta": false,
+      "stable": false
+    },
+    "ios_phone_list_table": {
       "dev": true,
       "beta": false,
       "stable": false
